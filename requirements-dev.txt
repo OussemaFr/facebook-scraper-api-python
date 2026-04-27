@@ -12,7 +12,7 @@ isort>=5.11.0
 mypy>=0.990
 
 # Build & Publishing
-twine>=4.0.0
+twine>=6.2.0
 build>=0.10.0
 
 # Base requirements
